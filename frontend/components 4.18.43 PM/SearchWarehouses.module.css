@@ -1,0 +1,103 @@
+/* --- Modular Styles: SearchWarehouses.module.css --- */
+
+.searchContainer {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: var(--text-light);
+    border-radius: var(--border-radius);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.searchHeader {
+    text-align: center;
+    margin-bottom: 30px;
+    color: var(--primary-color);
+}
+
+.searchForm {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-bottom: 30px;
+    padding: 15px;
+    border: 1px solid #eee;
+    border-radius: var(--border-radius);
+}
+
+.formGroup {
+    display: flex;
+    flex-direction: column;
+}
+
+.formGroup label {
+    font-weight: 500;
+    margin-bottom: 5px;
+    color: var(--text-dark);
+}
+
+.formGroup input, .formGroup select {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    transition: border-color 0.3s;
+}
+
+.formGroup input:focus, .formGroup select:focus {
+    border-color: var(--primary-color);
+    outline: none;
+}
+
+.searchButton {
+    grid-column: 1 / -1; /* Make the button span all columns */
+    padding: 12px 25px;
+    font-size: 1.1rem;
+    margin-top: 10px;
+}
+
+/* Warehouse Card Styling */
+.warehouseList {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.warehouseCard {
+    border: 1px solid #e0e0e0;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.warehouseCard:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.warehouseInfo {
+    padding: 20px;
+}
+
+.warehouseInfo h3 {
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.warehouseInfo p {
+    margin: 5px 0;
+    font-size: 0.95rem;
+}
+
+.cardFooter {
+    background-color: #f9f9f9;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cardFooter .price {
+    font-weight: bold;
+    color: var(--success-color);
+    font-size: 1.2rem;
+}
